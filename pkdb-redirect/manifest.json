@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "PokemonDB Sprites → Pokedex Redirect",
+  "version": "1.0.0",
+  "description": "Redirects pokemondb.net/sprites/<name> to /pokedex/<name>.",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["https://pokemondb.net/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "ruleset_1", "enabled": true, "path": "rules_1.json" }
+    ]
+  }
+}

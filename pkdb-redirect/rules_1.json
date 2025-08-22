@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://pokemondb.net/pokedex/\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https://pokemondb\\.net/sprites/([^/?#]+)(?:[/?#].*)?$",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]
